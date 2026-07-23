@@ -43,3 +43,5 @@ Contiene las tablas finales con los indicadores obtenidos durante el análisis.
 
 Este proyecto permitió aplicar SQL en un contexto de negocio, transformando datos financieros en métricas útiles para evaluar desempeño y apoyar la toma de decisiones.
 
+![Desempeño Financiero](desempeño_financiero.png)
+
